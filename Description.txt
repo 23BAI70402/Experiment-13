@@ -1,0 +1,17 @@
+In this experiment, we learn how to perform CRUD operations on a MongoDB database using Mongoose in a Node.js environment. The steps include setting up a Node.js project, connecting to a local MongoDB database (productDB), and defining a Product schema with fields: name, price, and category.
+
+We then implement Express routes for the following operations:
+
+Create (POST /products) – Adds a new product to the database with validation.
+
+Read all (GET /products) – Retrieves all products from the database.
+
+Read by ID (GET /products/:id) – Retrieves a specific product using its _id.
+
+Update (PUT /products/:id) – Updates the fields of a specific product using its _id.
+
+Delete (DELETE /products/:id) – Removes a product from the database by _id.
+
+Postman (or Thunder Client) is used to test these API endpoints. By executing POST, GET, PUT, and DELETE requests, we can validate the data operations and see the real-time effect in MongoDB.
+
+This experiment reinforces concepts of RESTful API design, structured data handling, schema validation, error handling, and database connectivity, which are fundamental in backend development.
